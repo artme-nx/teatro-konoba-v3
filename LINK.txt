@@ -1,8 +1,10 @@
+Klijent: Teatro Konoba (Zadar)
+
 Stranica online (GitHub Pages):
-https://artme-nx.github.io/test-premium/
+https://artme-nx.github.io/teatro-konoba-v3/
 
 Repozitorij:
-https://github.com/artme-nx/test-premium
+https://github.com/artme-nx/teatro-konoba-v3
 
-Objavljeno: 2026-07-05
+Objavljeno: 2026-07-07
 Deploy: gh-pages branch (statički export iz `npm run build` → out/)
